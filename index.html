@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="Personal portfolio of Ariane Ashley, a coder and IT student."
+  />
+
+  <title>Ariane Ashley | Coder & IT Student</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Ariane Ashley home">
+        <span>&lt;</span>ariash<span>/&gt;</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <span id="themeIcon">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">This is</p>
+
+        <h1>
+          Ariane
+          <span>Ashley.</span>
+        </h1>
+
+        <p class="hero-description">
+          An IT student and aspiring full-stack developer who enjoys building
+          clean, useful, and visually engaging digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects">
+            View my work
+            <span>↗</span>
+          </a>
+
+          <a class="button button-secondary" href="#contact">
+            Get in touch
+          </a>
+        </div>
+
+        <div class="social-links" aria-label="Social links">
+          <a href="https://github.com/ariashcodes" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/ariane-ashley-mae-solina-baldemor-889366404/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="mailto:ariashsolina@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-dot dot-one"></div>
+        <div class="floating-dot dot-two"></div>
+
+        <div class="code-card">
+          <div class="code-card-top">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+          </div>
+
+          <pre><code><span class="code-pink">const</span> developer = {
+  name: <span class="code-string">"Ariane"</span>,
+  role: <span class="code-string">"IT Student"</span>,
+  passion: <span class="code-string">"Creating"</span>,
+  available: <span class="code-blue">true</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 — About me</p>
+        <h2>Turning ideas into<br /><span>digital reality.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I’m currently studying Information Technology and developing my
+            skills in front-end and back-end development.
+          </p>
+
+          <p>
+            I like combining logical problem-solving with thoughtful design to
+            create websites that are simple, responsive, and enjoyable to use.
+          </p>
+
+          <a class="text-link" href="#contact">
+            Let’s work together <span>→</span>
+          </a>
+        </div>
+
+        <div class="about-facts reveal">
+          <div class="fact">
+            <span class="fact-number">02+</span>
+            <span class="fact-label">Years coding</span>
+          </div>
+
+          <div class="fact">
+            <span class="fact-number">15+</span>
+            <span class="fact-label">Projects completed</span>
+          </div>
+
+          <div class="fact">
+            <span class="fact-number">∞</span>
+            <span class="fact-label">Ideas to explore</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 — Skills</p>
+          <h2>My current<br /><span>toolkit.</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Front-end</h3>
+            <p>
+              Building responsive interfaces with clean structure and
+              thoughtful interactions.
+            </p>
+
+            <div class="skill-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">{ }</div>
+            <h3>Back-end</h3>
+            <p>
+              Creating functional systems, handling data, and connecting
+              applications to databases.
+            </p>
+
+            <div class="skill-tags">
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">✦</div>
+            <h3>Design</h3>
+            <p>
+              Exploring visual systems, layout, branding, and user-focused
+              digital experiences.
+            </p>
+
+            <div class="skill-tags">
+              <span>UI Design</span>
+              <span>Figma</span>
+              <span>Branding</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading projects-heading reveal">
+        <div>
+          <p class="eyebrow">03 — Selected work</p>
+          <h2>Things I’ve<br /><span>built.</span></h2>
+        </div>
+
+        <div class="filter-buttons" aria-label="Project filters">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="web">Web</button>
+          <button class="filter-button" data-filter="php">PHP</button>
+          <button class="filter-button" data-filter="design">Design</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-large reveal" data-category="web">
+          <div class="project-image project-pink">
+            <span class="project-number">01</span>
+            <div class="mock-browser">
+              <div class="browser-bar"></div>
+              <div class="browser-content">
+                <div class="mock-line large"></div>
+                <div class="mock-line"></div>
+                <div class="mock-block"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3>Pinkroom</h3>
+              <p>Minimal lifestyle landing page</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="php">
+          <div class="project-image project-dark">
+            <span class="project-number">02</span>
+            <div class="dashboard-shape">
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3>Taskflow</h3>
+              <p>PHP task management system</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="design">
+          <div class="project-image project-peach">
+            <span class="project-number">03</span>
+            <div class="design-shape"></div>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3>Brand Study</h3>
+              <p>Visual identity exploration</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card project-large reveal" data-category="web">
+          <div class="project-image project-lilac">
+            <span class="project-number">04</span>
+            <div class="phone-shape">
+              <div class="phone-screen"></div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3>Study Buddy</h3>
+              <p>Student productivity application</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-content reveal">
+          <p class="eyebrow">04 — Contact</p>
+          <h2>Have an idea?<br /><span>Let’s talk.</span></h2>
+
+          <p>
+            Whether you have a project in mind, a question, or just want to say
+            hello, my inbox is always open.
+          </p>
+
+          <a class="email-link" href="mailto:ariashsolina@gmail.com">
+            ariashsolina@gmail.com
+          </a>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button class="button button-primary submit-button" type="submit">
+            Send message <span>↗</span>
+          </button>
+
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> Ariane Ashley</p>
+      <p>Designed & coded with <span class="heart">♥</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
